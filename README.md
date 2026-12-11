@@ -51,3 +51,17 @@ Los perfiles de Instagram, Facebook, YouTube y LinkedIn ya no se cargan en un if
 - Si no se proporciona imagen, se mantiene la tarjeta gráfica con el icono de la plataforma.
 - La imagen puede ser una URL pública directa (por ejemplo JPG, PNG, WEBP) o un enlace de Google Drive que permita obtener vista previa; la disponibilidad depende de permisos y del formato compartido.
 - Se añadió `image_url` a `public.social_profiles`. Ejecuta la migración SQL actualizada en Supabase para agregar la columna a una tabla ya existente.
+
+
+## Carga inicial de proyectos y perfiles sociales
+
+Se incluye `portfolio-projects-seed.sql` con cinco proyectos web y ocho perfiles sociales compartidos para el portafolio.
+
+1. Abre Supabase > SQL Editor.
+2. Verifica que las tablas `public.projects` y `public.social_profiles` existan y que la migración de perfiles sociales esté aplicada.
+3. Ejecuta `portfolio-projects-seed.sql`.
+4. Recarga el portafolio y comprueba las secciones Proyectos y Redes.
+
+El script evita duplicar registros si ya existe un registro con la misma URL. Las tarjetas de proyectos sin portada muestran un diseño tipográfico de respaldo hasta que se agreguen capturas desde el panel de administración.
+
+El enlace de Instagram de So Cool Tech se normalizó a `https://www.instagram.com/SOCOOLTECHHN/` a partir del texto proporcionado; confirma que el perfil corresponde a la cuenta correcta.

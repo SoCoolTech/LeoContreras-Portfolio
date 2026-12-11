@@ -40,7 +40,9 @@ function renderProjects(){
    const el=document.createElement('article');el.className='project-card'+(p._type==='social'?' social-project-card':'');el.tabIndex=0;
    const thumb=p._type==='social'
      ? (p.image ? `<img class="project-image social-project-image" loading="lazy" src="${esc(imageUrl(p.image))}" alt="${esc(p.title)}" onerror="this.outerHTML='<div class=&quot;social-project-thumb&quot;><span>${esc((p.platform||'social').toUpperCase())}</span><strong>${esc(p.platform==='instagram'?'◎':p.platform==='facebook'?'f':p.platform==='youtube'?'▶':p.platform==='linkedin'?'in':'↗')}</strong></div>'">` : `<div class="social-project-thumb"><span>${esc((p.platform||'social').toUpperCase())}</span><strong>${esc(p.platform==='instagram'?'◎':p.platform==='facebook'?'f':p.platform==='youtube'?'▶':p.platform==='linkedin'?'in':'↗')}</strong></div>`)
-     : `<img class="project-image" loading="lazy" src="${esc(imageUrl(p.image))}" alt="${esc(p.title)}">`;
+     : (p.image
+       ? `<img class="project-image" loading="lazy" src="${esc(imageUrl(p.image))}" alt="${esc(p.title)}" onerror="this.outerHTML='<div class=&quot;project-placeholder&quot;><span>PROYECTO DIGITAL</span><strong>${esc(p.title)}</strong></div>'">`
+       : `<div class="project-placeholder"><span>${esc((p.category||'PROYECTO').toUpperCase())}</span><strong>${esc(p.title)}</strong></div>`);
    el.innerHTML=`${thumb}<div class="project-info"><small>${p._type==='social'?'REDES SOCIALES':esc(p.category||'Proyecto')}</small><h3>${esc(p.title)}</h3><p>${esc(p.description||'')}</p><span class="project-link">${p._type==='social'?'Ver perfil ↗':p.url?'Explorar proyecto ↗':'Ver detalles ↗'}</span></div>`;
    const open=()=>{
      if(p._type==='social'){openResourceOverlay(p.title,p.description,p.profile_url,'social');return}
