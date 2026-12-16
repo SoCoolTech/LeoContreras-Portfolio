@@ -65,3 +65,17 @@ Se incluye `portfolio-projects-seed.sql` con cinco proyectos web y ocho perfiles
 El script evita duplicar registros si ya existe un registro con la misma URL. Las tarjetas de proyectos sin portada muestran un diseño tipográfico de respaldo hasta que se agreguen capturas desde el panel de administración.
 
 El enlace de Instagram de So Cool Tech se normalizó a `https://www.instagram.com/SOCOOLTECHHN/` a partir del texto proporcionado; confirma que el perfil corresponde a la cuenta correcta.
+
+
+## Proyectos por tipo, vista previa y certificados (diciembre 2026)
+
+- **Contenido base en `portfolio-data.js`.** Proyectos, marcas de redes sociales y certificados viven en este archivo y se muestran siempre, aunque Supabase no responda. Lo que agregues desde "Administrar portafolio" se suma automáticamente; los duplicados (misma URL o mismo título de certificado) se omiten.
+- **Proyectos organizados por tipo:** Sitios web, Aplicaciones, Gestión de redes sociales, Marketing y Diseño. Los filtros muestran cuántos proyectos hay en cada tipo y solo aparecen los tipos que tienen contenido.
+- **Vista previa en las tarjetas.** Cada sitio web muestra una captura real del sitio dentro de un marco de navegador (servicio público mShots de WordPress.com, no requiere clave). La primera vez puede tardar unos segundos mientras se genera. Al abrir la tarjeta, el sitio se carga en vivo con selector Escritorio / Tableta / Móvil.
+- **Redes sociales agrupadas por marca.** Una tarjeta por marca con acceso directo a cada perfil (las redes no permiten mostrarse dentro de otros sitios).
+- **Certificados** en `assets/certificados/` con miniatura, área, emisor y fecha. Al hacer clic se ve el certificado completo y, si existe, el PDF original.
+- **Secciones vacías ocultas.** Si una sección (Video, Diseño, Certificaciones, Redes) no tiene contenido, se oculta junto con su enlace del menú y las secciones visibles se renumeran.
+- **Métricas del inicio** calculadas a partir del contenido real (sitios, marcas, certificaciones).
+- **Rendimiento y móvil:** la foto de perfil pasó de 5 MB a ~130 KB, se eliminó `assets.zip` (copia antigua de 7 MB que se publicaba con el sitio) y se corrigió un desbordamiento que hacía que el sitio se viera alejado en teléfonos.
+
+Para agregar un certificado nuevo sin usar Supabase: copia la imagen a `assets/certificados/` y añade un bloque en `certifications` dentro de `portfolio-data.js`.

@@ -205,3 +205,96 @@ main,.section-shell,.projects,.contact-section,footer{max-width:100%;min-width:0
 .project-placeholder:before{content:"";position:absolute;width:190px;height:190px;right:-55px;top:-95px;border:1px solid #d0147066;border-radius:50%;box-shadow:0 0 0 18px #d0147010,0 0 0 38px #00e5ff09}
 .project-placeholder span{position:relative;color:var(--cyan);font:700 8px Rajdhani,sans-serif;letter-spacing:2px;text-transform:uppercase}
 .project-placeholder strong{position:relative;max-width:90%;color:#fff;font:800 clamp(15px,2vw,22px) Orbitron,sans-serif;line-height:1.25;text-wrap:balance}
+
+/* ===== Proyectos organizados por tipo, vista previa en tarjetas y certificados (dic 2026) ===== */
+[hidden]{display:none!important}
+.filters button b{margin-left:6px;font:700 9px Orbitron,sans-serif;opacity:.7}
+.project-groups{display:flex;flex-direction:column;gap:42px;min-width:0}
+.project-group{min-width:0;scroll-margin-top:100px}
+.group-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap;margin-bottom:16px;padding-bottom:10px;border-bottom:1px dashed var(--line)}
+.group-head h3{margin:0;font:700 16px Orbitron,sans-serif;display:flex;gap:10px;align-items:center}
+.group-head h3 span{font-size:10px;color:var(--cyan);border:1px solid #70c8d055;border-radius:20px;padding:3px 8px}
+.group-head p{margin:0;color:var(--muted);font-size:11px;max-width:460px;line-height:1.6}
+.project-card{display:flex;flex-direction:column}
+.project-card:focus-visible,.certification-card:focus-visible,.gallery-item:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.project-info{display:flex;flex-direction:column;flex:1}
+.project-info .project-link{margin-top:auto}
+.project-info .status{font-style:normal;color:var(--cyan)}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 12px}
+.tag-row span{font-size:9px;font-weight:700;color:var(--muted);border:1px solid var(--line);border-radius:20px;padding:3px 8px;background:var(--glass)}
+/* Miniatura tipo navegador con captura real del sitio */
+.browser-shot{position:relative;background:var(--bg2);border-bottom:1px solid var(--line);overflow:hidden}
+.browser-bar{display:flex;align-items:center;gap:5px;height:24px;padding:0 10px;background:color-mix(in srgb,var(--panel) 85%,#000);border-bottom:1px solid var(--line)}
+.browser-bar i{width:7px;height:7px;border-radius:50%;background:#ffffff30}
+.browser-bar i:nth-child(1){background:#ff5f57}.browser-bar i:nth-child(2){background:#febc2e}.browser-bar i:nth-child(3){background:#28c840}
+.browser-bar span{margin-left:8px;flex:1;min-width:0;font-size:9px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:#ffffff0d;border-radius:5px;padding:2px 8px}
+.browser-view{position:relative;aspect-ratio:16/10;overflow:hidden;background:linear-gradient(135deg,#632d5233,#00e5ff10)}
+.browser-view img{position:absolute;inset:0;width:100%;height:auto;min-height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .4s,transform .5s}
+.browser-view img.ready{opacity:1}
+.project-card:hover .browser-view img.ready{transform:scale(1.04)}
+.shot-loader{position:absolute;inset:0;display:grid;place-items:center;font-size:10px;color:var(--muted);letter-spacing:1px}
+.browser-shot:not(.is-loading) .shot-loader{display:none}
+.browser-shot.is-loading .browser-view{background:linear-gradient(100deg,#ffffff05 30%,#ffffff14 50%,#ffffff05 70%) 0 0/250% 100%;animation:shimmer 1.4s linear infinite}
+@keyframes shimmer{to{background-position:-250% 0}}
+.preview-chip{position:absolute;right:10px;bottom:10px;z-index:2;font-size:9px;font-weight:800;color:#fff;background:linear-gradient(120deg,#d01470,#632d52);border-radius:20px;padding:6px 10px;opacity:0;transform:translateY(6px);transition:.25s;box-shadow:0 6px 18px #0006}
+.project-card:hover .preview-chip,.project-card:focus-visible .preview-chip{opacity:1;transform:none}
+@media(hover:none){.preview-chip{opacity:1;transform:none}}
+.project-cover{position:relative}
+.project-cover .project-image{height:auto;aspect-ratio:16/10;object-position:top left}
+.browser-view .project-placeholder{position:absolute;inset:0;height:100%}
+.project-cover .project-placeholder{height:auto;aspect-ratio:16/10}
+/* Tarjetas de marcas en redes */
+.social-brand-thumb{position:relative;aspect-ratio:16/10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(circle at 25% 20%,#d0147033,transparent 55%),radial-gradient(circle at 80% 90%,#00e5ff1f,transparent 50%),var(--bg2)}
+.social-brand-thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35}
+.social-brand-thumb strong{position:relative;font:800 clamp(14px,1.6vw,18px) Orbitron,sans-serif;text-align:center;padding:0 14px}
+.social-brand-icons{position:relative;display:flex;gap:10px}
+.social-brand-icons span,.social-preview-icon,.social-big-icon{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;font:800 20px "Space Grotesk",sans-serif;color:#fff;box-shadow:0 8px 22px #0005}
+.pf-instagram .social-preview-icon,.social-brand-icons .pf-instagram,.pf-instagram.social-card .social-big-icon{background:linear-gradient(45deg,#f9ce34,#ee2a7b 45%,#6228d7)}
+.pf-facebook .social-preview-icon,.social-brand-icons .pf-facebook,.pf-facebook.social-card .social-big-icon{background:#1877f2}
+.pf-youtube .social-preview-icon,.social-brand-icons .pf-youtube{background:#ff0000}
+.pf-linkedin .social-preview-icon,.social-brand-icons .pf-linkedin{background:#0a66c2}
+.social-links-panel{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.social-link-row{display:flex;align-items:center;gap:14px;padding:12px 14px;border:1px solid var(--line);border-radius:13px;background:var(--glass);transition:.2s}
+.social-link-row:hover{border-color:#d0147099;transform:translateX(3px)}
+.social-link-row>span:nth-child(2){display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}
+.social-link-row small{color:var(--muted);font-size:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.social-link-row em{font-style:normal;font-size:10px;font-weight:800;color:var(--cyan)}
+.social-card{text-decoration:none;color:inherit}
+.social-card .social-big-icon{margin-bottom:4px}
+/* Modal de vista previa */
+.preview-stage{margin-top:15px}
+.device-switch{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:30px;background:var(--glass);margin-bottom:10px}
+.device-switch button{border:0;background:none;color:var(--muted);font-size:10px;font-weight:700;padding:7px 12px;border-radius:20px;cursor:pointer}
+.device-switch button.active{background:linear-gradient(120deg,#d01470,#632d52);color:#fff}
+.preview-viewport{position:relative;display:flex;justify-content:center;background:var(--bg2);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.preview-viewport iframe#projectFrame{position:relative;z-index:1;margin:0;border:0;border-radius:0;transition:width .3s;height:min(64vh,640px);max-width:100%}
+.preview-fallback{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;opacity:.5}
+.preview-fallback img{max-width:70%;max-height:75%;border-radius:8px;filter:blur(1px)}
+.preview-fallback p{font-size:10px;color:var(--muted);margin:0}
+.cert-preview{margin:16px 0 0;background:#f6f7fa;border-radius:12px;border:1px solid var(--line);overflow:auto;max-height:68vh;display:flex;justify-content:center}
+.cert-preview img{display:block;max-width:100%;height:auto}
+/* Certificados */
+.certification-card{cursor:pointer;display:flex;flex-direction:column}
+.certification-thumb{position:relative}
+.certification-thumb img{object-fit:cover;object-position:top;transition:transform .35s}
+.certification-card:hover .certification-thumb img{transform:scale(1.04)}
+.cert-area{position:absolute;left:10px;top:10px;font-size:9px;font-weight:800;letter-spacing:.5px;color:#fff;background:#111018cc;backdrop-filter:blur(6px);border:1px solid #ffffff26;border-radius:20px;padding:4px 9px}
+.certification-info{flex:1}
+.certification-info small{font:700 8px Rajdhani,sans-serif;letter-spacing:1.4px;color:var(--pink);text-transform:uppercase}
+.certification-info .cert-date{color:var(--cyan);font-weight:700}
+.certification-info .project-link{margin-top:auto}
+/* Galería con pocas piezas */
+.image-grid[data-count="1"]{grid-template-columns:minmax(0,1fr)}
+.image-grid[data-count="1"] .gallery-item img{height:auto;max-height:560px;object-fit:contain;background:#15131a}
+.image-grid[data-count="2"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+.image-grid[data-count="2"] .gallery-item img,.image-grid[data-count="3"] .gallery-item img{height:300px}
+.image-grid[data-count="3"]{grid-template-columns:repeat(3,minmax(0,1fr))}
+/* Métricas del hero enlazadas */
+.hero-metrics a{display:flex;gap:9px;align-items:flex-start;color:inherit;text-decoration:none}
+.hero-metrics a:hover b{color:var(--pink)}
+@media(max-width:850px){.project-group .project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.project-group .project-grid{grid-template-columns:minmax(0,1fr)}.group-head{flex-direction:column;gap:6px}.image-grid[data-count="2"],.image-grid[data-count="3"]{grid-template-columns:minmax(0,1fr)}.preview-viewport iframe#projectFrame{height:52dvh}.device-switch{display:none}}
+html,body{overflow-x:clip}
+@supports not (overflow:clip){html,body{overflow-x:hidden}}
+.hero-bottomline{flex-wrap:wrap;max-width:100%}
+@media(max-width:700px){.ambient{display:none}}
