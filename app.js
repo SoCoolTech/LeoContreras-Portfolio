@@ -44,7 +44,7 @@ function mergeContent(){
  // Perfiles sociales: los de marcas conocidas se agrupan; el resto forma su propia marca.
  const brands=STATIC.socialBrands.map(b=>({...b,profiles:b.profiles.map(x=>({...x}))}));
  const known=new Set(brands.flatMap(b=>b.profiles.map(x=>normUrl(x.url))));
- db.social.forEach(s=>{const url=s.profile_url||'';if(!url||known.has(normUrl(url)))return;known.add(normUrl(url));const name=String(s.title||'').split('·')[0].trim()||PLATFORM[platformOf(s.platform,url)]?.name||'Perfil';let b=brands.find(x=>x.brand.toLowerCase()===name.toLowerCase());if(!b){b={brand:name,description:s.description||'',profiles:[],image:s.image_url||''};brands.push(b)}b.profiles.push({platform:platformOf(s.platform,url),url})});
+ db.social.forEach(s=>{const url=s.profile_url||'';if(!url||known.has(normUrl(url)))return;known.add(normUrl(url));const name=String(s.title||'').split('·')[0].trim()||PLATFORM[platformOf(s.platform,url)]?.name||'Perfil';let b=brands.find(x=>x.brand.toLowerCase()===name.toLowerCase());if(!b){b={brand:name,description:s.description||'',profiles:[],image:s.image_url||''};brands.push(b)}const pf=platformOf(s.platform,url);if(b.profiles.some(x=>x.platform===pf))return;b.profiles.push({platform:pf,url})});
  brands.forEach(b=>projects.push({title:b.brand,category:'social',description:b.description||'Presencia digital y contenido en redes sociales.',profiles:b.profiles,image:b.image||'',own:!!b.own}));
  const certifications=[];
  STATIC.certifications.forEach(c=>{if(keep('c:'+c.title.toLowerCase()))certifications.push({...c})});
@@ -128,7 +128,8 @@ function openProject(p){
   frame.style.display='block';frame.src=safe(p.url);frame.style.width='100%';
   stage.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{stage.querySelectorAll('[data-w]').forEach(x=>x.classList.toggle('active',x===b));frame.style.width=b.dataset.w});
  }else{
-  if(p.image){const c=document.createElement('figure');c.id='certPreview';c.className='cert-preview';c.innerHTML=`<img src="${esc(imageUrl(p.image))}" alt="${esc(p.title)}">`;frame.parentNode.insertBefore(c,frame)}
+  if(p.gallery?.length){const g=document.createElement('div');g.id='certPreview';g.className='project-gallery';g.innerHTML=p.gallery.map((src,i)=>`<a href="${esc(src)}" target="_blank" rel="noopener"><img loading="lazy" src="${esc(src)}" alt="${esc(p.title)} · pantalla ${i+1}"></a>`).join('');frame.parentNode.insertBefore(g,frame)}
+  else if(p.image){const c=document.createElement('figure');c.id='certPreview';c.className='cert-preview';c.innerHTML=`<img src="${esc(imageUrl(p.image))}" alt="${esc(p.title)}">`;frame.parentNode.insertBefore(c,frame)}
   ext.href=wa+'?text='+encodeURIComponent('Hola, quisiera conocer más sobre '+p.title+'.');ext.textContent='Consultar por WhatsApp ↗'
  }
  $('#projectModal').classList.add('open')

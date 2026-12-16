@@ -56,6 +56,22 @@ window.PORTFOLIO_DATA = {
       tags: ['Next.js', 'Supabase', 'Comunidad']
     },
     {
+      title: 'Cx Fidelity Card',
+      category: 'app',
+      description: 'App SaaS multiempresa de fidelización para negocios en Honduras: puntos, recompensas, caja con QR/NFC y tarjeta digital del cliente en PWA y Wallet. React, NestJS y PostgreSQL.',
+      image: 'assets/proyectos/cx-fidelity/06-dashboard-negocio.webp',
+      gallery: [
+        'assets/proyectos/cx-fidelity/06-dashboard-negocio.webp',
+        'assets/proyectos/cx-fidelity/02-dashboard-global.webp',
+        'assets/proyectos/cx-fidelity/10-identificacion-qr-nfc.webp',
+        'assets/proyectos/cx-fidelity/08-catalogo-recompensas.webp',
+        'assets/proyectos/cx-fidelity/15-tarjeta-membresia.webp',
+        'assets/proyectos/cx-fidelity/18-tarjeta-wallet.webp'
+      ],
+      status: 'En desarrollo',
+      tags: ['SaaS', 'Fidelización', 'PWA']
+    },
+    {
       title: 'So Cool Tech · Identidad de marca',
       category: 'design',
       description: 'Sistema de identidad visual: logotipo en versiones oscura, clara y acento, paleta de color y avatares para redes sociales.',
@@ -103,7 +119,7 @@ window.PORTFOLIO_DATA = {
       own: true,
       profiles: [
         { platform: 'facebook', url: 'https://www.facebook.com/SOCOOLTECHHN/' },
-        { platform: 'instagram', url: 'https://www.instagram.com/SOCOOLTECHHN/' }
+        { platform: 'instagram', url: 'https://www.instagram.com/SOCOOLTECH/' }
       ]
     }
   ],
