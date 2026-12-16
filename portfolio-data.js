@@ -60,6 +60,11 @@ window.PORTFOLIO_DATA = {
       category: 'app',
       description: 'Sistema de punto de venta para negocios en Honduras: ventas y caja, inventario, clientes, proveedores, compras y gastos, cotizaciones y reportes.',
       url: 'https://pleased-teal-trout-10.hostingersite.com/',
+      // El sitio no permite mostrarse dentro de otro (frame-ancestors 'none'),
+      // así que la tarjeta muestra capturas reales y un botón para abrir la app.
+      embed: false,
+      image: 'assets/proyectos/virtualpos/acceso.webp',
+      gallery: ['assets/proyectos/virtualpos/acceso.webp'],
       tags: ['Punto de venta', 'Inventario', 'Reportes']
     },
     {
@@ -72,9 +77,11 @@ window.PORTFOLIO_DATA = {
         'assets/proyectos/cx-fidelity/negocio.webp',
         'assets/proyectos/cx-fidelity/caja.webp',
         'assets/proyectos/cx-fidelity/recompensas.webp',
-        'assets/proyectos/cx-fidelity/cliente-pwa.webp'
+        'assets/proyectos/cx-fidelity/cliente-pwa.webp',
+        'assets/proyectos/cx-fidelity/acceso.webp'
       ],
       url: 'https://inspired-mistyrose-goldfinch-82.hostingersite.com/',
+      embed: false,
       status: 'En desarrollo',
       tags: ['SaaS', 'Fidelización', 'PWA']
     },
