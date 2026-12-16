@@ -56,6 +56,13 @@ window.PORTFOLIO_DATA = {
       tags: ['Next.js', 'Supabase', 'Comunidad']
     },
     {
+      title: 'VirtualPOS-HN',
+      category: 'app',
+      description: 'Sistema de punto de venta para negocios en Honduras: ventas y caja, inventario, clientes, proveedores, compras y gastos, cotizaciones y reportes.',
+      url: 'https://pleased-teal-trout-10.hostingersite.com/',
+      tags: ['Punto de venta', 'Inventario', 'Reportes']
+    },
+    {
       title: 'Cx Fidelity Card',
       category: 'app',
       description: 'App SaaS multiempresa de fidelización para negocios en Honduras: puntos, recompensas, caja con QR/NFC y tarjeta digital del cliente en PWA y Wallet. React, NestJS y PostgreSQL.',
@@ -67,7 +74,7 @@ window.PORTFOLIO_DATA = {
         'assets/proyectos/cx-fidelity/recompensas.webp',
         'assets/proyectos/cx-fidelity/cliente-pwa.webp'
       ],
-      // url: 'https://…',  ← al agregar la URL pública, la tarjeta abre la app en vivo
+      url: 'https://inspired-mistyrose-goldfinch-82.hostingersite.com/',
       status: 'En desarrollo',
       tags: ['SaaS', 'Fidelización', 'PWA']
     },

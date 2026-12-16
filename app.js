@@ -84,7 +84,7 @@ function projectCard(p){
  el.append(projectThumb(p));
  const type=TYPES.find(t=>t.key===p.category);
  const tags=(p.tags||[]).map(t=>`<span>${esc(t)}</span>`).join('');
- const action=p.category==='social'?`${p.profiles.length} perfil${p.profiles.length>1?'es':''} ↗`:p.url?'Ver sitio en vivo ↗':'Ver detalles ↗';
+ const action=p.category==='social'?`${p.profiles.length} perfil${p.profiles.length>1?'es':''} ↗`:p.url?(p.category==='app'?'Abrir app en vivo ↗':'Ver sitio en vivo ↗'):'Ver detalles ↗';
  const info=document.createElement('div');info.className='project-info';
  info.innerHTML=`<small>${esc(type?.label||p.category||'Proyecto')}${p.status?` · <em class="status">${esc(p.status)}</em>`:''}</small><h3>${esc(p.title)}</h3><p>${esc(p.description||'')}</p>${tags?`<div class="tag-row">${tags}</div>`:''}<span class="project-link">${action}</span>`;
  el.append(info);
@@ -121,7 +121,7 @@ function openProject(p){
   box.innerHTML=p.profiles.map(x=>{const pl=PLATFORM[x.platform]||{name:hostOf(x.url),icon:'↗'};return `<a class="social-link-row pf-${esc(x.platform)}" href="${esc(safe(x.url))}" target="_blank" rel="noopener noreferrer"><span class="social-preview-icon">${esc(pl.icon)}</span><span><b>${esc(pl.name)}</b><small>${esc(x.url.replace(/^https?:\/\/(www\.)?/,''))}</small></span><em>Abrir ↗</em></a>`}).join('')+'<small class="social-embed-note">Las redes sociales no permiten mostrarse dentro de otros sitios, por eso cada perfil se abre en una pestaña nueva.</small>';
   frame.parentNode.insertBefore(box,frame)
  }else if(p.url){
-  ext.href=safe(p.url);ext.textContent='Abrir sitio ↗';
+  ext.href=safe(p.url);ext.textContent=p.category==='app'?'Abrir app ↗':'Abrir sitio ↗';
   const stage=document.createElement('div');stage.id='previewStage';stage.className='preview-stage';
   stage.innerHTML=`<div class="device-switch" role="group" aria-label="Tamaño de vista previa"><button data-w="100%" class="active">Escritorio</button><button data-w="820px">Tableta</button><button data-w="390px">Móvil</button></div><div class="preview-viewport"><div class="preview-fallback"><img alt="" src="${esc(shotUrl(p.url))}"><p>Si el sitio no carga aquí, usa “Abrir sitio”.</p></div></div>`;
   frame.parentNode.insertBefore(stage,frame);stage.querySelector('.preview-viewport').append(frame);
