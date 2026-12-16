@@ -59,7 +59,7 @@ from (values
    'https://www.facebook.com/SOCOOLTECHHN/',
    'Presencia de So Cool Tech en Facebook.', 70),
   ('So Cool Tech · Instagram', 'instagram',
-   'https://www.instagram.com/SOCOOLTECHHN/',
+   'https://www.instagram.com/SOCOOLTECH/',
    'Presencia de So Cool Tech en Instagram.', 80)
 ) as v(title, platform, profile_url, description, display_order)
 where not exists (

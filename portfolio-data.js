@@ -103,7 +103,7 @@ window.PORTFOLIO_DATA = {
       own: true,
       profiles: [
         { platform: 'facebook', url: 'https://www.facebook.com/SOCOOLTECHHN/' },
-        { platform: 'instagram', url: 'https://www.instagram.com/SOCOOLTECHHN/' }
+        { platform: 'instagram', url: 'https://www.instagram.com/SOCOOLTECH/' }
       ]
     }
   ],
