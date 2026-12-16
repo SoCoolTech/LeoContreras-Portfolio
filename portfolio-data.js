@@ -56,18 +56,32 @@ window.PORTFOLIO_DATA = {
       tags: ['Next.js', 'Supabase', 'Comunidad']
     },
     {
+      title: 'VirtualPOS-HN',
+      category: 'app',
+      description: 'Sistema de punto de venta para negocios en Honduras: ventas y caja, inventario, clientes, proveedores, compras y gastos, cotizaciones y reportes.',
+      url: 'https://pleased-teal-trout-10.hostingersite.com/',
+      // El sitio no permite mostrarse dentro de otro (frame-ancestors 'none'),
+      // así que la tarjeta muestra capturas reales y un botón para abrir la app.
+      embed: false,
+      image: 'assets/proyectos/virtualpos/acceso.webp',
+      gallery: ['assets/proyectos/virtualpos/acceso.webp'],
+      tags: ['Punto de venta', 'Inventario', 'Reportes']
+    },
+    {
       title: 'Cx Fidelity Card',
       category: 'app',
       description: 'App SaaS multiempresa de fidelización para negocios en Honduras: puntos, recompensas, caja con QR/NFC y tarjeta digital del cliente en PWA y Wallet. React, NestJS y PostgreSQL.',
-      image: 'assets/proyectos/cx-fidelity/06-dashboard-negocio.webp',
+      image: 'assets/proyectos/cx-fidelity/plataforma.webp',
       gallery: [
-        'assets/proyectos/cx-fidelity/06-dashboard-negocio.webp',
-        'assets/proyectos/cx-fidelity/02-dashboard-global.webp',
-        'assets/proyectos/cx-fidelity/10-identificacion-qr-nfc.webp',
-        'assets/proyectos/cx-fidelity/08-catalogo-recompensas.webp',
-        'assets/proyectos/cx-fidelity/15-tarjeta-membresia.webp',
-        'assets/proyectos/cx-fidelity/18-tarjeta-wallet.webp'
+        'assets/proyectos/cx-fidelity/plataforma.webp',
+        'assets/proyectos/cx-fidelity/negocio.webp',
+        'assets/proyectos/cx-fidelity/caja.webp',
+        'assets/proyectos/cx-fidelity/recompensas.webp',
+        'assets/proyectos/cx-fidelity/cliente-pwa.webp',
+        'assets/proyectos/cx-fidelity/acceso.webp'
       ],
+      url: 'https://inspired-mistyrose-goldfinch-82.hostingersite.com/',
+      embed: false,
       status: 'En desarrollo',
       tags: ['SaaS', 'Fidelización', 'PWA']
     },
