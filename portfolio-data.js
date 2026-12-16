@@ -59,15 +59,15 @@ window.PORTFOLIO_DATA = {
       title: 'Cx Fidelity Card',
       category: 'app',
       description: 'App SaaS multiempresa de fidelización para negocios en Honduras: puntos, recompensas, caja con QR/NFC y tarjeta digital del cliente en PWA y Wallet. React, NestJS y PostgreSQL.',
-      image: 'assets/proyectos/cx-fidelity/06-dashboard-negocio.webp',
+      image: 'assets/proyectos/cx-fidelity/plataforma.webp',
       gallery: [
-        'assets/proyectos/cx-fidelity/06-dashboard-negocio.webp',
-        'assets/proyectos/cx-fidelity/02-dashboard-global.webp',
-        'assets/proyectos/cx-fidelity/10-identificacion-qr-nfc.webp',
-        'assets/proyectos/cx-fidelity/08-catalogo-recompensas.webp',
-        'assets/proyectos/cx-fidelity/15-tarjeta-membresia.webp',
-        'assets/proyectos/cx-fidelity/18-tarjeta-wallet.webp'
+        'assets/proyectos/cx-fidelity/plataforma.webp',
+        'assets/proyectos/cx-fidelity/negocio.webp',
+        'assets/proyectos/cx-fidelity/caja.webp',
+        'assets/proyectos/cx-fidelity/recompensas.webp',
+        'assets/proyectos/cx-fidelity/cliente-pwa.webp'
       ],
+      // url: 'https://…',  ← al agregar la URL pública, la tarjeta abre la app en vivo
       status: 'En desarrollo',
       tags: ['SaaS', 'Fidelización', 'PWA']
     },
