@@ -63,9 +63,17 @@ window.PORTFOLIO_DATA = {
       // El sitio no permite mostrarse dentro de otro (frame-ancestors 'none'),
       // así que la tarjeta muestra capturas reales y un botón para abrir la app.
       embed: false,
-      image: 'assets/proyectos/virtualpos/acceso.webp',
-      gallery: ['assets/proyectos/virtualpos/acceso.webp'],
-      tags: ['Punto de venta', 'Inventario', 'Reportes']
+      image: 'assets/proyectos/virtualpos/dashboard.webp',
+      gallery: [
+        'assets/proyectos/virtualpos/dashboard.webp',
+        'assets/proyectos/virtualpos/punto-de-venta.webp',
+        'assets/proyectos/virtualpos/escaner.webp',
+        'assets/proyectos/virtualpos/reportes.webp',
+        'assets/proyectos/virtualpos/factura.webp',
+        'assets/proyectos/virtualpos/facturacion-cai.webp',
+        'assets/proyectos/virtualpos/acceso.webp'
+      ],
+      tags: ['Punto de venta', 'Facturación SAR', 'Inventario']
     },
     {
       title: 'Cx Fidelity Card',
