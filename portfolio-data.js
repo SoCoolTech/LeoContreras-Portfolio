@@ -15,42 +15,42 @@ window.PORTFOLIO_DATA = {
     {
       title: 'Torbello Real Estate Advisors',
       category: 'web',
-      description: 'Sitio web para una firma inmobiliaria bilingüe en Connecticut, con enfoque en servicios inmobiliarios y conexión con la comunidad.',
+      description: 'Sitio en inglés y español para una inmobiliaria de Connecticut que atiende a la comunidad latina.',
       url: 'https://torbello.com/',
       tags: ['Bienes raíces', 'Bilingüe', 'EE. UU.']
     },
     {
       title: 'Vertical Safety HN',
       category: 'web',
-      description: 'Sitio web y tienda digital para soluciones de seguridad industrial, protección contra caídas y equipos especializados.',
+      description: 'Sitio y tienda en línea para una empresa que vende equipo de seguridad industrial y protección contra caídas.',
       url: 'https://www.verticalsafetyhn.shop/',
       tags: ['E-commerce', 'Industrial']
     },
     {
       title: 'Grupo Casem',
       category: 'web',
-      description: 'Plataforma web para una empresa del sector inmobiliario en Honduras.',
+      description: 'Sitio web para una empresa inmobiliaria en Honduras.',
       url: 'https://grupocasem.com/',
       tags: ['Bienes raíces', 'Honduras']
     },
     {
       title: 'Ana Tienda Online',
       category: 'web',
-      description: 'Tienda online orientada a comercio electrónico y presentación de productos.',
+      description: 'Tienda en línea para mostrar y vender productos.',
       url: 'https://anatiendaonline.com/',
       tags: ['E-commerce', 'Catálogo']
     },
     {
       title: 'CDMX Servicio Técnico',
       category: 'web',
-      description: 'Sitio para presentar servicios técnicos en Ciudad de México, con contacto directo y diseño adaptable.',
+      description: 'Página para un servicio técnico en Ciudad de México, pensada para que los clientes escriban directo desde el teléfono.',
       url: 'https://blackopal-404.github.io/CDMX-Servicio-Tecnico/',
       tags: ['Servicios', 'Landing page']
     },
     {
       title: 'So Cool Tech Networking',
       category: 'app',
-      description: 'Plataforma para una comunidad tecnológica y creativa: perfiles profesionales, portafolios, proyectos colaborativos y mensajería. Next.js, React y Supabase.',
+      description: 'Una comunidad en línea para gente de tecnología y creativos: cada quien tiene su perfil y portafolio, colabora en proyectos y chatea con otros. Hecha con Next.js y Supabase.',
       image: 'assets/proyectos/sct-networking-cover.webp',
       status: 'En desarrollo',
       tags: ['Next.js', 'Supabase', 'Comunidad']
@@ -58,7 +58,7 @@ window.PORTFOLIO_DATA = {
     {
       title: 'VirtualPOS-HN',
       category: 'app',
-      description: 'Sistema de punto de venta para negocios en Honduras: ventas y caja, inventario, clientes, proveedores, compras y gastos, cotizaciones y reportes.',
+      description: 'Punto de venta en la nube para negocios hondureños. Cobra con escáner, lleva inventario y clientes, y emite facturas con CAI del SAR.',
       url: 'https://pleased-teal-trout-10.hostingersite.com/',
       // El sitio no permite mostrarse dentro de otro (frame-ancestors 'none'),
       // así que la tarjeta muestra capturas reales y un botón para abrir la app.
@@ -78,7 +78,7 @@ window.PORTFOLIO_DATA = {
     {
       title: 'Cx Fidelity Card',
       category: 'app',
-      description: 'App SaaS multiempresa de fidelización para negocios en Honduras: puntos, recompensas, caja con QR/NFC y tarjeta digital del cliente en PWA y Wallet. React, NestJS y PostgreSQL.',
+      description: 'Programa de lealtad para negocios en Honduras: los clientes juntan puntos, los cambian por premios y llevan su tarjeta en el celular. Hecha con React, NestJS y PostgreSQL.',
       image: 'assets/proyectos/cx-fidelity/plataforma.webp',
       gallery: [
         'assets/proyectos/cx-fidelity/plataforma.webp',
@@ -96,7 +96,7 @@ window.PORTFOLIO_DATA = {
     {
       title: 'So Cool Tech · Identidad de marca',
       category: 'design',
-      description: 'Sistema de identidad visual: logotipo en versiones oscura, clara y acento, paleta de color y avatares para redes sociales.',
+      description: 'Logo, paleta de colores y avatares para redes de So Cool Tech, en versión clara y oscura.',
       image: 'assets/proyectos/sct-brand-identity.webp',
       tags: ['Branding', 'Logotipo', 'Paleta']
     }
@@ -107,7 +107,7 @@ window.PORTFOLIO_DATA = {
   socialBrands: [
     {
       brand: 'Vertical Safety HN',
-      description: 'Contenido y presencia digital para una marca de seguridad industrial.',
+      description: 'Contenido y manejo de redes para una marca de seguridad industrial.',
       profiles: [
         { platform: 'facebook', url: 'https://www.facebook.com/verticalsafetyhn/' },
         { platform: 'instagram', url: 'https://www.instagram.com/verticalsafetyhn/' }
@@ -115,7 +115,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       brand: 'Beauty Care HN',
-      description: 'Gestión de redes para una marca de belleza y cuidado personal.',
+      description: 'Manejo de redes para una marca de belleza y cuidado personal.',
       profiles: [
         { platform: 'facebook', url: 'https://www.facebook.com/p/Beauty-Care-Hn-100095288653792/' },
         { platform: 'instagram', url: 'https://www.instagram.com/bcare.hn/' }
@@ -123,21 +123,21 @@ window.PORTFOLIO_DATA = {
     },
     {
       brand: 'Torbello Real Estate',
-      description: 'Presencia en Instagram para la firma inmobiliaria Torbello en Connecticut.',
+      description: 'Instagram de la inmobiliaria Torbello, en Connecticut.',
       profiles: [
         { platform: 'instagram', url: 'https://www.instagram.com/torbello_ct/' }
       ]
     },
     {
       brand: 'Ilka Torres Realtor',
-      description: 'Perfil profesional para una agente de bienes raíces.',
+      description: 'Página de Facebook de una agente de bienes raíces.',
       profiles: [
         { platform: 'facebook', url: 'https://www.facebook.com/IlkaTorresRealtor' }
       ]
     },
     {
       brand: 'So Cool Tech',
-      description: 'Canales de la comunidad tecnológica y creativa So Cool Tech.',
+      description: 'Las redes de So Cool Tech, nuestra comunidad de tecnología y creatividad.',
       own: true,
       profiles: [
         { platform: 'facebook', url: 'https://www.facebook.com/SOCOOLTECHHN/' },
@@ -153,7 +153,7 @@ window.PORTFOLIO_DATA = {
       issuer: 'EF SET',
       issued_at: '26 feb 2025',
       area: 'Idiomas',
-      description: 'Puntaje 65/100, nivel C1 Avanzado del MCER en comprensión lectora y auditiva.',
+      description: 'Nivel C1 (avanzado) en lectura y comprensión auditiva, con 65 de 100 puntos.',
       image: 'assets/certificados/ingles-efset.jpg',
       thumb: 'assets/certificados/ingles-efset-thumb.webp'
     },
@@ -190,7 +190,7 @@ window.PORTFOLIO_DATA = {
       issuer: 'DAI',
       issued_at: '13 sep 2022',
       area: 'Ciberseguridad',
-      description: 'Capacitación en concienciación de seguridad informática.',
+      description: 'Capacitación para reconocer y evitar riesgos de seguridad informática.',
       image: 'assets/certificados/mitnick.jpg',
       thumb: 'assets/certificados/mitnick-thumb.webp',
       pdf: 'assets/certificados/mitnick.pdf'

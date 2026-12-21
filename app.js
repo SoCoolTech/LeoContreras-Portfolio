@@ -23,11 +23,11 @@ const optimizeImage=async file=>{if(!file?.type.startsWith('image/'))throw Error
 const upload=async(file,folder)=>{const clean=file.name.normalize('NFKD').replace(/[^a-zA-Z0-9._-]+/g,'-').replace(/^-+|-+$/g,'');const path=`${folder}/${Date.now()}-${crypto.randomUUID()}-${clean||'file'}`;const {error}=await sb.storage.from(BUCKET).upload(path,file,{upsert:false,contentType:file.type||'application/octet-stream'});if(error)throw error;return sb.storage.from(BUCKET).getPublicUrl(path).data.publicUrl};
 const STATIC=window.PORTFOLIO_DATA||{projects:[],socialBrands:[],certifications:[],videos:[],images:[]};
 const TYPES=[
- {key:'web',label:'Sitios web',short:'Web',note:'Sitios publicados. Abre cualquier tarjeta para navegar el sitio en vivo sin salir del portafolio.'},
- {key:'app',label:'Aplicaciones',short:'Aplicaciones',note:'Plataformas y herramientas a medida.'},
- {key:'social',label:'Gestión de redes sociales',short:'Redes',note:'Marcas para las que creo contenido y gestiono su presencia digital.'},
- {key:'marketing',label:'Marketing digital',short:'Marketing',note:'Campañas y estrategias de comunicación.'},
- {key:'design',label:'Diseño e identidad',short:'Diseño',note:'Identidades visuales y piezas gráficas.'}
+ {key:'web',label:'Sitios web',short:'Web',note:'Sitios que están en línea. Ábrelos para navegarlos aquí mismo.'},
+ {key:'app',label:'Aplicaciones',short:'Aplicaciones',note:'Sistemas hechos a la medida para negocios.'},
+ {key:'social',label:'Gestión de redes sociales',short:'Redes',note:'Marcas a las que les manejo el contenido y las redes.'},
+ {key:'marketing',label:'Marketing digital',short:'Marketing',note:'Campañas y estrategias.'},
+ {key:'design',label:'Diseño e identidad',short:'Diseño',note:'Logos, identidades y piezas gráficas.'}
 ];
 const PLATFORM={facebook:{name:'Facebook',icon:'f'},instagram:{name:'Instagram',icon:'◎'},youtube:{name:'YouTube',icon:'▶'},linkedin:{name:'LinkedIn',icon:'in'},tiktok:{name:'TikTok',icon:'♪'}};
 const normUrl=s=>{try{const u=new URL(s,location.href);return (u.hostname.replace(/^www\./,'')+u.pathname.replace(/\/+$/,'')).toLowerCase()}catch{return String(s||'').toLowerCase()}};
